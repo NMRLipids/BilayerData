@@ -7,6 +7,7 @@ sameAs:
   pubchem.compound: 9547158
   lipidmaps: LMGP10010007
   slm: SLM:000026217
+  metabolights: MTBLC89530
 bioschema_properties:
   iupacName: '[(2R)-1-hexadecanoyloxy-3-phosphonooxypropan-2-yl](Z)-octadec-11-enoate'
   name: palmitoyl-cis-vaccenoylphosphatidic acid
@@ -27,3 +28,15 @@ bioschema_properties:
       name: LIPID MAPS®
       url: https://www.lipidmaps.org/
       sameAs: https://www.lipidmaps.org/databases/lmsd/LMGP10010007
+  alternateName:
+  - 1-Hexadecanoyl-2-(11Z-octadecenoyl)-sn-phosphatidic acid
+  - 1-Palmitoyl-2-vaccenoyl-sn-glycero-3-phosphate
+  - '[(2R)-3-(hexadecanoyloxy)-2-[(11Z)-octadec-11-enoyloxy]propoxy]phosphonic acid'
+  - PA(16:0/18:1)
+  - PA(16:0/18:1n7)
+  - PA(16:0/18:1w7)
+  - PA(34:1)
+  - Phosphatidic acid(16:0/18:1)
+  - Phosphatidic acid(16:0/18:1n7)
+  - Phosphatidic acid(16:0/18:1w7)
+  - Phosphatidic acid(34:1)

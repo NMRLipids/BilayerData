@@ -14,10 +14,11 @@ bioschema_properties:
   name: 2,3-di(tetradecanoyloxy)propyl-trimethylazanium
   image: https://pubchem.ncbi.nlm.nih.gov/image/imgsrv.fcgi?cid=14763875&t=l
   imageAttribution:
-    creditText: '"DMTAP 2D structure depiction" from PubChem CID 14763875 (https://pubchem.ncbi.nlm.nih.gov/compound/14763875#section=2D-Structure),
-      National Center for Biotechnology Information, U.S. National Library of Medicine. PubChem
-      2D and 3D structure images may be reused without special permission; see https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines.
-      Cite: Kim S, Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res. 2025;53(D1):D1516-D1525.
+    creditText: '"DMTAP 2D structure depiction" from PubChem CID 9807745 (https://pubchem.ncbi.nlm.nih.gov/compound/9807745#section=2D-Structure),
+      National Center for Biotechnology Information, U.S. National Library of Medicine.
+      PubChem 2D and 3D structure images may be reused without special permission;
+      see https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines. Cite: Kim S,
+      Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res. 2025;53(D1):D1516-D1525.
       doi:10.1093/nar/gkae1059'
     license:
       name: NLM Copyright and Privacy Policies
@@ -26,10 +27,11 @@ bioschema_properties:
     source:
       name: PubChem
       url: https://pubchem.ncbi.nlm.nih.gov/
-      sameAs: https://pubchem.ncbi.nlm.nih.gov/compound/14763875#section=2D-Structure
-      identifier: CID 14763875
+      sameAs: https://pubchem.ncbi.nlm.nih.gov/compound/9807745#section=2D-Structure
+      identifier: CID 9807745
     citation:
-      name: Kim S, Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res. 2025;53(D1):D1516-D1525.
+      name: Kim S, Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res.
+        2025;53(D1):D1516-D1525.
       identifier: doi:10.1093/nar/gkae1059
       url: https://doi.org/10.1093/nar/gkae1059
   alternateName:

@@ -7,6 +7,7 @@ sameAs:
   pubchem.compound: 9547189
   lipidmaps: LMGP12010006
   slm: SLM:000509264
+  metabolights: MTBLC137162
 bioschema_properties:
   iupacName: '[(2R)-1-hexadecanoyloxy-3-[[3-[[(2R)-3-hexadecanoyloxy-2-[(Z)-octadec-11-enoyl]oxypropoxy]-hydroxyphosphoryl]oxy-2-hydroxypropoxy]-hydroxyphosphoryl]oxypropan-2-yl]
     (Z)-octadec-11-enoate'
@@ -29,3 +30,5 @@ bioschema_properties:
       name: LIPID MAPS®
       url: https://www.lipidmaps.org/
       sameAs: https://www.lipidmaps.org/databases/lmsd/LMGP12010006
+  alternateName:
+  - CL(1'-[16:0/18:1(11Z)],3'-[16:0/18:1(11Z)])

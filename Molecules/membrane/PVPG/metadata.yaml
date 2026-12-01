@@ -8,6 +8,7 @@ sameAs:
   lipidmaps: LMGP04010008
   slm: SLM:000042037
   pdb.ligand: PGV
+  metabolights: MTBLC44946
 bioschema_properties:
   iupacName: '[(2R)-1-[[(2S)-2,3-dihydroxypropoxy]-hydroxyphosphoryl]oxy-3-hexadecanoyloxypropan-2-yl]
     (Z)-octadec-11-enoate'
@@ -29,3 +30,34 @@ bioschema_properties:
       name: LIPID MAPS®
       url: https://www.lipidmaps.org/
       sameAs: https://www.lipidmaps.org/databases/lmsd/LMGP04010008
+  alternateName:
+  - PG(16:0/18:1(11Z))
+  - 1-hexadecanoyl-2-(11Z-octadecenoyl)-sn-glycero-3-phospho-(1'-sn-glycerol)
+  - RefChem:1048595
+  - ((2S)-2,3-dihydroxypropoxy)((2R)-3-(hexadecanoyloxy)-2-((11Z)-octadec-11-enoyloxy)propoxy)phosphinic
+    acid
+  - (1R)-2-{[{[(2S)-2,3-DIHYDROXYPROPYL]OXY}(HYDROXY)PHOSPHORYL]OXY}-1-[(PALMITOYLOXY)METHYL]ETHYL
+    (11E)-OCTADEC-11-ENOATE
+  - '[(2R)-1-[[(2S)-2,3-dihydroxypropoxy]-hydroxyphosphoryl]oxy-3-hexadecanoyloxypropan-2-yl]
+    (Z)-octadec-11-enoate'
+  - PGV
+  - 1-hexadecanoyl-2-[(11Z)-octadec-9-enoyl]-sn-glycero-3-phospho-(1'-sn-glycerol)
+  - SCHEMBL30651729
+  - CHEBI:44946
+  - LMGP04010008
+  - Phosphatidylglycerol(16:0/18:1n7)
+  - Phosphatidylglycerol(16:0/18:1w7)
+  - GPG(16:0/18:1n7)
+  - GPG(16:0/18:1w7)
+  - PG(16:0/18:1n7)
+  - PG(16:0/18:1w7)
+  - PG 16:0/18:1(11Z)
+  - 1-palmitoyl-2-vaccenoyl-sn-glycero-3-phosphoglycerol
+  - Q27120586
+  - 1-hexadecanoyl-2-(11Z-octadecenoyl)-sn-glycero-3-phospho-(1'-glycerol)
+  - PG(16:0/18:1); PG(34:1); PG(16:0_18:1)
+  - PHOSPHATIDYLGLYCEROL; 2-VACCENOYL-1-PALMITOYL-SN-GLYCEROL-3-PHOSPHOGLYCEROL
+  - (19R,25S)-22,25,26-trihydroxy-22-oxido-16-oxo-17,21,23-trioxa-22lambda(5)-phosphahexacosan-19-yl
+    (11Z)-octadec-11-enoate
+  - (1R)-2-{[(R)-{[(2S)-2,3-dihydroxypropyl]oxy}(hydroxy)phosphoryl]oxy}-1-[(hexadecanoyloxy)methyl]ethyl
+    (11Z)-octadec-11-enoate

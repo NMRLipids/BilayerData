@@ -30,3 +30,9 @@ bioschema_properties:
       name: LIPID MAPS®
       url: https://www.lipidmaps.org/
       sameAs: https://www.lipidmaps.org/databases/lmsd/LMFA11000571
+  alternateName:
+  - CH3‒[CH2]18‒CH3
+  - eicosane
+  - EICOSANE
+  - n-eicosane
+  - octyldodecane

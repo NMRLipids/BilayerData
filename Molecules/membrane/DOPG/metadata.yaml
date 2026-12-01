@@ -27,6 +27,39 @@ bioschema_properties:
       name: Creative Commons Attribution 4.0 International
       url: https://creativecommons.org/licenses/by/4.0/
     source:
-      name: LIPID MAPS®
-      url: https://www.lipidmaps.org/
-      sameAs: https://www.lipidmaps.org/databases/lmsd/LMGP04010985
+      name: PubChem
+      url: https://pubchem.ncbi.nlm.nih.gov/
+      sameAs: https://pubchem.ncbi.nlm.nih.gov/compound/11846228#section=2D-Structure
+      identifier: CID 11846228
+    citation:
+      name: Kim S, Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res.
+        2025;53(D1):D1516-D1525.
+      identifier: doi:10.1093/nar/gkae1059
+      url: https://doi.org/10.1093/nar/gkae1059
+  alternateName:
+  - DOPG
+  - 1,2-Dioleoyl-sn-glycero-3-phosphoglycerol
+  - DTXSID201273171
+  - 1,2-Dioleoylphosphatidylglycerol
+  - di-C18-1(C)-PG
+  - RefChem:411804
+  - DTXCID001703742
+  - 66322-31-4
+  - Dioleoylphosphatidylglycerol
+  - 62700-69-0
+  - (2R)-3-(((2,3-Dihydroxypropoxy)(hydroxy)phosphoryl)oxy)propane-1,2-diyl dioleate
+  - 2,3-BIS[[(Z)-OCTADEC-9-ENOYL]OXY]PROPOXY-(2,3-DIHYDROXYPROPOXY)PHOSPHINIC ACID
+  - orb1983105
+  - SCHEMBL16282028
+  - DSNRWDQKZIEDDB-GCMPNPAFSA-N
+  - 18:1 (.DELTA.9-Cis) PG
+  - PD008337
+  - HY-142980
+  - CS-0374625
+  - A76213
+  - T74230
+  - 1,2-Dioleoyl-sn-glycero-3-phospho-rac-1-glycerol
+  - (2R)-3-{[(2,3-Dihydroxypropoxy)(hydroxy)phosphoryl]oxy}-2-{[(9Z)-octadec-9-enoyl]oxy}propyl
+    (9Z)-octadec-9-enoate
+  - '[(2R)-3-[2,3-dihydroxypropoxy(hydroxy)phosphoryl]oxy-2-[(Z)-octadec-9-enoyl]oxypropyl]
+    (Z)-octadec-9-enoate'

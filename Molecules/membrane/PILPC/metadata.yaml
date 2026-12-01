@@ -6,6 +6,7 @@ sameAs:
   ChEBI: CHEBI:179027
   pubchem.compound: 6439299
   lipidmaps: LMGP01010589
+  metabolights: MTBLC179027
 bioschema_properties:
   iupacName: '[(2R)-3-hexadecanoyloxy-2-[(6Z,9Z)-octadeca-6,9-dienoyl]oxypropyl] 2-(trimethylazaniumyl)ethyl
     phosphate'

@@ -7,6 +7,7 @@ sameAs:
   pubchem.compound: 24778871
   lipidmaps: LMGP01010816
   slm: SLM:000013547
+  metabolights: MTBLC73865
 bioschema_properties:
   iupacName: '[(2R)-2-[(4Z,7Z,10Z,13Z,16Z)-docosa-4,7,10,13,16-pentaenoyl]oxy-3-octadecanoyloxypropyl]
     2-(trimethylazaniumyl)ethyl phosphate'
@@ -28,3 +29,11 @@ bioschema_properties:
       name: LIPID MAPS®
       url: https://www.lipidmaps.org/
       sameAs: https://www.lipidmaps.org/databases/lmsd/LMGP01010816
+  alternateName:
+  - 1-Stearoyl-2-docosapentaenoyl-sn-glycero-3-phosphocholine
+  - 1-Stearoyl-2-osbondoyl-sn-glycero-3-phosphocholine
+  - GPCho 18:0/22:5(4Z,7Z,10Z,13Z,16Z)
+  - GPCho(18:0/22:5(4Z,7Z,10Z,13Z,16Z))
+  - PC 18:0/22:5(4Z,7Z,10Z,13Z,16Z)
+  - PC(18:0/22:5(4Z,7Z,10Z,13Z,16Z))
+  - phosphatidylcholine(18:0/22:5(4Z,7Z,10Z,13Z,16Z))

@@ -30,7 +30,8 @@ bioschema_properties:
       sameAs: https://pubchem.ncbi.nlm.nih.gov/compound/15744#section=2D-Structure
       identifier: CID 15744
     citation:
-      name: Kim S, Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res. 2025;53(D1):D1516-D1525.
+      name: Kim S, Chen J, Cheng T, et al. PubChem 2025 update. Nucleic Acids Res.
+        2025;53(D1):D1516-D1525.
       identifier: doi:10.1093/nar/gkae1059
       url: https://doi.org/10.1093/nar/gkae1059
   alternateName:

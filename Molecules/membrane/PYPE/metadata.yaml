@@ -8,6 +8,7 @@ sameAs:
   lipidmaps: LMGP02011228
   metabolights: MTBLC73999
   slm: SLM:000000661
+  pdb.ligand: 0V9
 bioschema_properties:
   iupacName: 2-azaniumylethyl (2R)-3-(hexadecanoyloxy)-2-[(9Z)-hexadec-9-enoyloxy]propyl
     phosphate
@@ -29,3 +30,11 @@ bioschema_properties:
       name: LIPID MAPS®
       url: https://www.lipidmaps.org/
       sameAs: https://www.lipidmaps.org/databases/lmsd/LMGP02011228
+  alternateName:
+  - 1-C16:0-2-C16:1(ω-7)-phosphatidylethanolamine zwitterion
+  - 1-hexadecanoyl-2-(9Z)-hexadecenoyl-sn-glycero-3-phosphoethanolamine zwitterion
+  - 1-hexadecanoyl-2-(9Z-hexadecenoyl)-sn-glycero-3-phosphoethanolamine zwitterion
+  - 1-palmitoyl-2-palmitoleoyl-sn-glycero-3-phosphoethanolamine zwitterion
+  - 2-ammonioethyl (2R)-2-[(9Z)-hexadec-9-enoyloxy]-3-(palmitoyloxy)propyl phosphate
+  - 2-ammonioethyl (2R)-3-(hexadecanoyloxy)-2-[(9Z)-hexadec-9-enoyloxy]propyl phosphate
+  - PE(16:0/16:1(9Z))

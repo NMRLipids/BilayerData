@@ -10,6 +10,8 @@ sameAs:
   slm: SLM:000000326
   pdb.ligand: ERG
   ChEMBL: CHEMBL1232562
+  unii: Z30RAY509F
+  cas: 57-87-4
 bioschema_properties:
   iupacName: (3S,9S,10R,13R,14R,17R)-17-[(E,2R,5R)-5,6-dimethylhept-3-en-2-yl]-10,13-dimethyl-2,3,4,9,11,12,14,15,16,17-decahydro-1H-cyclopenta[a]phenanthren-3-ol
   smiles: CC(C)[C@@H](C)\C=C\[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3C2=CC=C4[C@@]3(CC[C@@H](C4)O)C)C
