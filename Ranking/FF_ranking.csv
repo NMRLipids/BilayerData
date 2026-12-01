@@ -45,6 +45,7 @@ ID,FF,composition,T,Hydration,Q_FF,Q_OP,Q_OP_tails,Q_OP_heads
 749,Charmm-Drude polarizable,POPC (1),303.0,31.1,0.8059,,,
 684,Lipid17,POPC (1),298.15,50.0,0.7976,0.6725,0.7239,0.5697
 602,GAFFlipid,POPC (1),303.0,31.3,0.7804,,,
+982,Lipid21,POPC (1),298.0,40.0,0.7771,0.792,0.7831,0.8096
 734,Charmm-Drude,POPC (1),303.0,50.0,0.7691,,,
 535,"GROMOS-CKP, Berger/Chiu NH3 charges and PME",POPS (1),298.0,35.0,0.7687,0.3028,0.3524,0.2036
 425,"GROMOS-CKP, GROMOS NH3 charges and PME",POPS (1),298.0,35.0,0.7628,0.3796,0.4931,0.1525
@@ -106,6 +107,7 @@ ID,FF,composition,T,Hydration,Q_FF,Q_OP,Q_OP_tails,Q_OP_heads
 533,CHARMM36,POPC (1),303.0,31.1,0.4256,,,
 915,CHARMM36/LJ-PME,DLPC (1),293.0,43.1,0.4148,,,
 931,prosECCo 75 paper related data,DPPC (1),323.0,45.0,0.4128,0.6561,0.0,0.6561
+976,prosECCo75 paper related MD Simulation,DPPC (1),325.0,45.0,0.396,,,
 947,prosECCo75 paper related MD Simulation,DPPC (1),321.0,45.0,0.3944,0.6583,0.0,0.6583
 390,GAFFlipid,DPPC (1),323.0,30.5,0.3819,0.5881,0.0,0.5881
 658,MacRog,POPC (1),298.15,50.0,0.3818,0.6963,0.707,0.6749
@@ -145,6 +147,7 @@ ID,FF,composition,T,Hydration,Q_FF,Q_OP,Q_OP_tails,Q_OP_heads
 27,CHARMM36,DPPC (1),333.15,50.0,0.1766,0.1136,0.0,0.1136
 299,Berger and Modified Höltje model for cholesterol,CHOL:POPC (1:1),298.0,80.6,0.1698,0.1702,0.1953,0.0083
 305,Berger and Modified Höltje model for cholesterol,CHOL:POPC (1:15),298.0,57.0,0.1603,0.3775,0.5603,0.0118
+975,prosECCo75 paper related MD Simulation,DPPC (1),324.0,45.0,0.1324,0.7128,0.0,0.7128
 797,OpenFF,POPC (1),300.0,40.0,0.1238,0.5887,0.5704,0.6252
 882,OPLS-aa,POPE (1),310.0,40.0,0.123,0.065,0.0753,0.0445
 483,Lipid17 and Dang ions,POPS (1),298.0,50.0,0.119,0.042,0.0231,0.0799
@@ -160,6 +163,7 @@ ID,FF,composition,T,Hydration,Q_FF,Q_OP,Q_OP_tails,Q_OP_heads
 918,CHARMM36/LJ-PME,DLPC (1),323.0,43.1,0.0823,,,
 692,Slipids,CHOL:POPC (1:4),298.15,50.0,0.0748,,,
 497,Berger,POPC (1),298.0,57.0,0.0717,0.4474,0.6641,0.0138
+973,prosECCo75 paper related MD Simulation,DPPC (1),323.0,45.0,0.0701,0.7218,0.0,0.7218
 502,Berger,POPS (1),298.0,35.0,0.0695,0.0593,0.0246,0.1288
 919,CHARMM36/LJ-PME,DLPC (1),333.0,43.1,0.0667,,,
 917,CHARMM36/LJ-PME,DLPC (1),323.0,43.1,0.0662,,,
@@ -177,6 +181,7 @@ ID,FF,composition,T,Hydration,Q_FF,Q_OP,Q_OP_tails,Q_OP_heads
 952,prosECCo75 paper related MD Simulation,DPPC (1),323.0,45.0,0.0273,0.5998,0.0,0.5998
 936,prosECCo 75 paper related data,DPPC (1),321.0,45.0,0.0262,0.6337,0.0,0.6337
 955,prosECCo75 paper related MD Simulation,DPPC (1),324.0,45.0,0.0256,0.651,0.0,0.651
+977,prosECCo75 paper related MD Simulation,DPPC (1),322.0,45.0,0.0251,0.6662,0.0,0.6662
 949,prosECCo75 paper related MD Simulation,DPPC (1),322.0,45.0,0.0244,0.5932,0.0,0.5932
 673,Lipid17,CHOL:POPC (5:8),298.15,50.0,0.0189,,,
 694,Lipid17,CHOL:POPC (5:8),298.15,50.0,0.0179,,,
