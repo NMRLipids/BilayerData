@@ -40,7 +40,7 @@ TRJLENGTH: 500010.0
 NUMBER_OF_ATOMS: 39984
 DATEOFRUNNING: '2026-11-27'
 TYPEOFSYSTEM: lipid bilayer
-ID: -1
+ID: 983
 bioschema_properties:
   name: Molecular dynamics trajectory of a POPC bilayer at 298 K (Lipid21, GROMACS 2025.4, 500 ns)
   alternateName: >-
