@@ -50,7 +50,7 @@ TRAJECTORY_SIZE: 280905560
 TRJLENGTH: 500200.0
 NUMBER_OF_ATOMS: 30663
 DATEOFRUNNING: '2026-11-26'
-ID: -29
+ID: 986
 bioschema_properties:
   name: >-
     Molecular dynamics trajectory of a POT/DMPG/CLA (50:45:5) bilayer at 310 K (CHARMM36 (CHARMM
