@@ -125,3 +125,7 @@ bioschema_properties:
     doi: 10.5281/zenodo.23500336
     spdxLicenseList: 3.29.0
     retrieved: '2026-12-01'
+EXPERIMENT:
+  ORDERPARAMETER:
+    DMPC: []
+  FORMFACTOR: []
