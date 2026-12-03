@@ -16,8 +16,7 @@ GRO:
 PREEQTIME: 1.375
 TIMELEFTOUT: 180
 TEMPERATURE: 310.0
-SYSTEM: DOPC bilayer (128 lipids) with NaCl, MgCl2 and CaCl2 at 310 K, Slipids2020,
-  replica 2
+SYSTEM: DOPC bilayer (128 lipids) with NaCl, MgCl2 and CaCl2 at 310 K, Slipids2020, replica 2
 TYPEOFSYSTEM: lipid bilayer
 BATCHID: poppleton2026_slipids_DOPC
 AUTHORS_CONTACT: Erik Poppleton e.poppleton@zmbh.uni-heidelberg.de
@@ -152,3 +151,7 @@ bioschema_properties:
     doi: 10.5281/zenodo.23500594
     spdxLicenseList: 3.29.0
     retrieved: '2026-11-27'
+EXPERIMENT:
+  ORDERPARAMETER:
+    DOPC: []
+  FORMFACTOR: []
