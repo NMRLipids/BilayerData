@@ -60,7 +60,7 @@ TRAJECTORY_SIZE: 296477328
 TRJLENGTH: 500200.0
 NUMBER_OF_ATOMS: 32436
 DATEOFRUNNING: '2026-11-26'
-ID: -1
+ID: 998
 bioschema_properties:
   name: >-
     Molecular dynamics trajectory of a DMPC/CLA/SOD/MG/CAL (76:13:8:2:1) bilayer at 310 K (CHARMM36

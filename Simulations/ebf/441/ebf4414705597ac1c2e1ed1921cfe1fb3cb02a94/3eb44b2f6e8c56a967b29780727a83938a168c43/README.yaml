@@ -39,7 +39,7 @@ TRAJECTORY_SIZE: 296496404
 TRJLENGTH: 500200.0
 NUMBER_OF_ATOMS: 32372
 DATEOFRUNNING: '2026-11-26'
-ID: -37
+ID: 1004
 bioschema_properties:
   name: >-
     Molecular dynamics trajectory of a DMPC bilayer at 310 K (Slipids2020 (TIP3P), GROMACS 2026.3,
