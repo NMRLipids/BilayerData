@@ -25,6 +25,7 @@ Alphabetical list of contributors:
 - Julianne Hoeflich (@JHoeflich1)
 - Hector Martinez-Seara Monne (@hseara)
 - Lara Dautzenberg (@larabort)
+- Mahmoud Moqadam (@mahmoqadam)
 - Magnus-Elias Sletten (@MagnusSletten)
 - Markus Miettinen (@markussmiettinen)
 - Patrick Frankel (@PEFrankel)
