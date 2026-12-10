@@ -11,7 +11,7 @@ authors:
   - name: comcon1
     family-names: Nesterenko
     given-names: Alexey
-  - name: ohsOllila
+  - name: ohsOlilla
     family-names: Ollila
     given-names: O. H. Samuli
   - name: korbinib
@@ -27,7 +27,7 @@ authors:
   - name: markussmiettinen
     family-names: Miettinen
     given-names: Markus
-  - names: tfmFerreira 
+  - name: tfmFerreira
     family-names: Ferreira
     given-names: Tiago Mendes
   - name: akiirik
@@ -39,7 +39,7 @@ authors:
   - name: PEFrankel
     family-names: Frankel
     given-names: Patrick
-  - name: Avneesh.Singh 
+  - name: AvNeEsH71-iam
     family-names: Singh
     given-names: Avneesh
   - name: frgr2254
@@ -57,7 +57,7 @@ authors:
   - name: jagdep-singh
     family-names: Singh
     given-names: Jagdeep  
-  - name: ffavelar 
+  - name: ffavelar
     family-names: Favela-Rosales
     given-names: Fernando
   - name: MelbourneFL
@@ -72,6 +72,9 @@ authors:
   - name: hseara
     family-names: Monne
     given-names: Hector Martinez-Seara
+  - name: mahmoqadam
+    family-names: Moqadam
+    given-names: Mahmoud
   - name: pbuslaev
     family-names: Buslaev
     given-names: Pavel
@@ -82,6 +85,9 @@ authors:
     family-names: Poppleton
     given-names: Erik
     orcid: https://orcid.org/0000-0002-5146-5970
+  - name: eta025
+    family-names: Fjeldberg Taule
+    given-names: Emilie
 identifiers:
   - type: url
     value: >-
