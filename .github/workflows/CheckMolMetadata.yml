@@ -29,7 +29,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: NMRlipids/FAIRMD_lipids
-          ref: v1.7.0
+          ref: v1.8.0
           path: Databank
           
       - name: Install check-jsonschema
@@ -38,8 +38,13 @@ jobs:
       - name: Validate metadata.yaml files
         working-directory: BilayerData
         run: |
-          for file in Molecules/membrane/*/metadata.yaml Molecules/solution/*/metadata.yaml; do
+          for file in Molecules/membrane/*/metadata.yaml; do
             if [ -f "$file" ]; then
               check-jsonschema --schemafile ../Databank/src/fairmd/lipids/schema_validation/schema/molecule_schema.json "$file"
+            fi
+          done
+          for file in Molecules/solution/*/metadata.yaml; do
+            if [ -f "$file" ]; then
+              check-jsonschema --schemafile ../Databank/src/fairmd/lipids/schema_validation/schema/soluble_schema.json "$file"
             fi
           done
