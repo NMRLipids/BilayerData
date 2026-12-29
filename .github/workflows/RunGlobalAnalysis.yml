@@ -76,7 +76,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: NMRLipids/FAIRMD_lipids
-          ref: v1.7.0
+          ref: v1.8.0
           path: Databank
 
       - name: Compute new data

@@ -30,7 +30,7 @@ jobs:
 
       - name: Install FAIRMD_lipids dependencies
         run: |
-          python -m pip install 'fairmd-lipids==1.7.0'
+          python -m pip install 'fairmd-lipids==1.8.0'
 
       - name: Validate all README.yaml files 
         working-directory: BilayerData
